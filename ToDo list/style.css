@@ -1,0 +1,24 @@
+body{
+    background-color: grey;
+}
+
+
+h1{
+    margin-left: 45%;
+    margin-top: 10%;
+}
+
+input{
+    margin-left: 45%;
+    margin-top: 5%;
+    border: 1px solid black;
+    
+}
+
+button{
+    border: 1px solid black;
+}
+
+ul{
+    margin-left: 45%;
+}
